@@ -1,0 +1,15 @@
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+*.iml
+.idea/
+env.json
+HASIL/
+log_build.txt
+analisis.txt
+.kemajuan_build.txt
+*.iml
+.idea/
