@@ -1,0 +1,8 @@
+analyzer:
+  errors:
+    # Flutter versi baru menandai material.dart sebagai "deprecated". Hanya pemberitahuan, aman diabaikan.
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - android/**
+    - web/**

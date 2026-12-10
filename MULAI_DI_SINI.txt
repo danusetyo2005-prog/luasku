@@ -1,0 +1,9 @@
+LUASKU — REVISI PROTOTIPE
+1. Hentikan Flutter dan Node lama dengan Ctrl+C di terminal masing-masing.
+2. Ekstrak ZIP ini. Salin isi folder luasku_app ke folder proyek lama, pilih replace. Simpan cadangan terlebih dahulu. Jangan hapus server/.env lama.
+3. Buka server/.env lama, pertahankan GEMINI_API_KEY dan GEMINI_MODEL yang berhasil. Tambahkan TEACHER_PASSWORD= diikuti kata sandi pribadi minimal 12 karakter. Jangan bagikan file ini.
+4. Terminal 1: cd "C:\salin proyek 1\luasku_app\server" lalu node src/server.js. Jika modul tidak ditemukan, npm.cmd ci lalu ulangi node.
+5. Terminal 2: cd "C:\salin proyek 1\luasku_app" lalu flutter pub get, flutter analyze, flutter run -d chrome --dart-define=CHAT_API_URL=http://localhost:3000/api/chat
+6. Jika profil siswa otomatis masuk, klik Keluar. Pilih Masuk sebagai guru, masukkan kata sandi langkah 3. Pilih modul, masukkan judul, teks, tautan HTTPS video (YouTube dibuka eksternal, MP4 langsung diputar jika didukung), PDF, lalu publikasikan.
+7. Kembali ke login siswa. Buka materi modul terkait. Selesaikan tahapan belajar, buka Hasil Belajar dan klik Kirim nilai ke guru. Guru dapat melihat rekap setelah Muat ulang nilai.
+BATASAN: mode demo lokal satu guru, seluruh profil pada server dapat dilihat guru. Siswa masih menggunakan profil lokal tanpa autentikasi kuat; skor dikirim klien dan bisa dipalsukan. Jangan gunakan data siswa asli atau buka server ke internet. Belum ada Firebase, pemisahan kelas berdasarkan otorisasi, unggah berkas, QR, CSV, grafik, atau penilaian server-side. Video YouTube dibuka melalui tautan. Data demo disimpan server/data/ruang.json; jangan commit. Backend hanya localhost secara default. Flutter SDK tidak tersedia di lingkungan pembuat revisi; flutter analyze/build dan uji Gemini belum dijalankan. Node syntax dan unit test route demo telah dijalankan. Pertahankan cadangan.
