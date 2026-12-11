@@ -2,7 +2,7 @@ name: Deploy Flutter Web ke GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [luasku-final]
   workflow_dispatch:
 
 permissions:
