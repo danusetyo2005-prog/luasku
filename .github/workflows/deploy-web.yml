@@ -1,4 +1,4 @@
-name: Deploy Flutter Web ke GitHub Pages
+﻿name: Deploy Flutter Web ke GitHub Pages
 
 on:
   push:
@@ -30,7 +30,7 @@ jobs:
       - name: Mengunduh paket
         run: flutter pub get
       - name: Membangun versi web
-        run: flutter build web --release --base-href "/${{ github.event.repository.name }}/"
+        run: flutter build web --release --dart-define=CHAT_API_URL=https://jeremy-collectors-arena-furthermore.trycloudflare.com/api/chat --base-href "/${{ github.event.repository.name }}/"
       - uses: actions/upload-pages-artifact@v4
         with:
           path: build/web
@@ -44,3 +44,4 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
